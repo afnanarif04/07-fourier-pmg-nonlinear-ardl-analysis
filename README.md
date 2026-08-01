@@ -15,7 +15,6 @@ end to end without any proprietary or restricted input.
 
 ## Software requirements
 
-Tested on R 4.3.3 (Linux, Ubuntu 24.04). No commercial software required.
 
 ```r
 install.packages(c("plm", "ggplot2", "jsonlite", "Westerlund", "glasso"))
